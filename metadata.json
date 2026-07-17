@@ -1,0 +1,6 @@
+{
+  "name": "Hyperlocal Marketplace",
+  "description": "A premium, fast hyperlocal e-commerce marketplace featuring smart multi-store fulfillment visualization, live flash sale reservations, real-time stock updates, and a vendor order dashboard.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

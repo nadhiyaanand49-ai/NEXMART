@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Playfair Display", Georgia, serif;
+
+  /* Redefining Gray palette for elegant premium e-commerce colors */
+  --color-gray-50: #FAFAF7; /* off-white bg */
+  --color-gray-100: #F5F1EA; /* light beige section */
+  --color-gray-200: #E5E7EB; /* light gray borders */
+  --color-gray-300: #D1D5DB;
+  --color-gray-400: #9CA3AF;
+  --color-gray-500: #6B7280;
+  --color-gray-600: #4B5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #2E2E2E; /* charcoal text */
+  --color-gray-900: #2E2E2E; /* charcoal text */
+  --color-gray-950: #1C1C1C;
+
+  /* Redefining Emerald/Green palette to represent Muted Sage Green and Terracotta */
+  --color-emerald-50: rgba(143, 175, 157, 0.08);
+  --color-emerald-100: rgba(143, 175, 157, 0.16);
+  --color-emerald-200: rgba(143, 175, 157, 0.28);
+  --color-emerald-300: rgba(143, 175, 157, 0.45);
+  --color-emerald-400: #A6C5B3;
+  --color-emerald-500: #8FAF9D; /* Muted Sage Green */
+  --color-emerald-600: #C97B63; /* Soft Terracotta for primary actions */
+  --color-emerald-700: #B26952; /* Terracotta hover */
+  --color-emerald-800: #995944;
+  --color-emerald-900: #7E4837;
+  --color-emerald-950: #4B291F;
+
+  --color-green-50: rgba(143, 175, 157, 0.08);
+  --color-green-100: rgba(143, 175, 157, 0.16);
+  --color-green-200: rgba(143, 175, 157, 0.28);
+  --color-green-300: rgba(143, 175, 157, 0.45);
+  --color-green-400: #A6C5B3;
+  --color-green-500: #8FAF9D; /* Muted Sage Green */
+  --color-green-600: #C97B63; /* Soft Terracotta */
+  --color-green-700: #B26952;
+  --color-green-800: #995944;
+  --color-green-900: #7E4837;
+
+  /* Remap Purple/Indigo/Pink/Blue to eliminate highly saturated purple/blue colors */
+  --color-purple-50: #FCFAF9;
+  --color-purple-100: #F7F1EE;
+  --color-purple-200: #EBDCD5;
+  --color-purple-300: #DDC3B8;
+  --color-purple-400: #CDA293;
+  --color-purple-500: #C97B63; /* Soft Terracotta */
+  --color-purple-600: #C97B63;
+  --color-purple-700: #B26952;
+  --color-purple-800: #7E4837;
+  --color-purple-900: #4B291F;
+  --color-purple-950: #2E2E2E;
+
+  --color-pink-50: #FCFAF9;
+  --color-pink-100: #F7F1EE;
+  --color-pink-500: #C97B63;
+  --color-pink-600: #C97B63;
+
+  --color-indigo-50: #FAFAF7;
+  --color-indigo-100: #F5F1EA;
+  --color-indigo-500: #8FAF9D;
+  --color-indigo-600: #8FAF9D;
+  --color-indigo-800: #2E2E2E;
+  --color-indigo-900: #2E2E2E;
+
+  --color-blue-50: #FAFAF7;
+  --color-blue-500: #8FAF9D;
+  --color-blue-600: #8FAF9D;
+  --color-blue-700: #7BA28b;
+}
+
+/* Custom scrollbar hides and utilities */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Elegant Light/Calming Global Resets & Elements Styles */
+html, body {
+  background-color: #FAFAF7 !important;
+  color: #2E2E2E !important;
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  scrollbar-color: #E5E7EB #FAFAF7;
+}
+
+/* Ensure active page wrapper is off-white */
+#root, .min-h-screen {
+  background-color: #FAFAF7 !important;
+  color: #2E2E2E !important;
+}
+
+/* Make cards background white */
+.bg-white {
+  background-color: #FFFFFF !important;
+}
+
+/* Soft hover background overrides for cards and dropdown options */
+.bg-white:hover {
+  background-color: #FFFFFF !important;
+}
+
+/* Fix text colors for general black/dark labels to use charcoal */
+.text-gray-900, .text-zinc-900, .text-slate-900, .text-black {
+  color: #2E2E2E !important;
+}
+
+.text-gray-400, .text-zinc-400, .text-slate-400 {
+  color: #7A7A7A !important;
+}
+
+.text-gray-500, .text-zinc-500, .text-slate-500 {
+  color: #5A5A5A !important;
+}
+
+/* Ensure inputs look premium and match borders */
+input, textarea, select {
+  background-color: #FFFFFF !important;
+  color: #2E2E2E !important;
+  border-color: #E5E7EB !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #9CA3AF !important;
+}
+
+/* Handle borders to keep them as subtle outlines */
+.border-gray-50, 
+.border-gray-100, 
+.border-gray-200,
+.border-gray-300,
+.border-gray-300\/50,
+.border-slate-100 {
+  border-color: #E5E7EB !important;
+}
+
+/* Dropdown selections hover, lists divider and shadows */
+.divide-gray-50 > :not([hidden]) ~ :not([hidden]),
+.divide-gray-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #E5E7EB !important;
+}
+
+/* Soft shadows and rounded corners (10-14px) */
+.shadow-sm {
+  box-shadow: 0 1px 3px rgba(46, 46, 46, 0.05) !important;
+}
+.shadow-md {
+  box-shadow: 0 4px 12px rgba(46, 46, 46, 0.04) !important;
+}
+.shadow-lg {
+  box-shadow: 0 10px 25px -5px rgba(46, 46, 46, 0.06) !important;
+}
+.shadow-xl {
+  box-shadow: 0 20px 40px -10px rgba(46, 46, 46, 0.08) !important;
+}
+.shadow-2xl {
+  box-shadow: 0 25px 50px -12px rgba(46, 46, 46, 0.1) !important;
+}
+
+/* Rounding matches 10-14px where appropriate */
+.rounded-3xl {
+  border-radius: 14px !important;
+}
+.rounded-2xl {
+  border-radius: 12px !important;
+}
+.rounded-xl {
+  border-radius: 10px !important;
+}
+
+/* Premium smooth hover scale for cards */
+.hover-premium {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hover-premium:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -10px rgba(46, 46, 46, 0.1) !important;
+}
+
+/* Elegant serif titles without neon glow */
+.font-serif-glow {
+  text-shadow: none !important;
+}
